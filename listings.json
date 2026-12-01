@@ -12,8 +12,8 @@
     "mapboxToken": "pk.eyJ1IjoibWlrZW1jYzEwIiwiYSI6ImNtcGhxMnN0ZDAxZHcyd29yOWJrbHBsMXgifQ.XY6EeztU8KfuxxDq1X35JQ",
     "stats": {
       "totalVolume": "$9.9M+",
-      "transactions": 33,
-      "activeListings": 10,
+      "transactions": 40,
+      "activeListings": 12,
       "gliBrokerageVolume": "$1B+"
     },
     "videos": [
@@ -378,51 +378,6 @@
       "terms": "All Cash · Conventional"
     },
     {
-      "id": "6326-nw-4th",
-      "status": "active",
-      "badge": "For Sale",
-      "badgeType": "sale",
-      "tags": [
-        "sale",
-        "investment"
-      ],
-      "neighborhood": "Little River",
-      "city": "Miami, FL 33150",
-      "address": "6326 NW 4th Ave",
-      "type": "Multifamily — Legal Triplex / Non-Conforming Fourplex",
-      "mlsId": "A12019354",
-      "price": 595000,
-      "priceDisplay": "$595,000",
-      "priceNote": "$148,750/unit",
-      "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779511937/6326_nw_4_wjsqa5.jpg",
-      "imageBg": "linear-gradient(135deg,#0a1f0a,#153015)",
-      "coords": [
-        -80.2134,
-        25.839
-      ],
-      "mapLabel": "$595K · 6326 NW 4th",
-      "description": "Cash-flowing multifamily in the fast-emerging Little River submarket. Legal triplex operating as a non-conforming fourplex with 3 of 4 units currently leased. The vacant unit needs light work and represents immediate upside once stabilized.",
-      "highlights": [
-        "Unit 1: 2BD/1BA — $1,500/mo",
-        "Unit 2: 2BD/1BA — Vacant (light work needed)",
-        "Unit 3: 1BD/1BA — $1,200/mo",
-        "Unit 4: 1BD/1BA — $1,000/mo",
-        "Current gross rent: $3,700/mo",
-        "Stabilized potential: $5,200/mo",
-        "Near Wynwood · Little Haiti · Design District",
-        "Do not disturb tenants"
-      ],
-      "specs": {
-        "Units": "4",
-        "Stories": "2",
-        "Lot SF": "5,720",
-        "Bldg SF": "1,976",
-        "Year Built": "1929",
-        "Zoning": "4600"
-      },
-      "terms": "All Cash · FHA"
-    },
-    {
       "id": "2728-nw-3rd",
       "status": "active",
       "badge": "For Sale",
@@ -465,6 +420,127 @@
         "ML#": "A12070506"
       },
       "terms": "All Cash · Conventional · FHA · VA"
+    },
+    {
+      "status": "active",
+      "badge": "For Sale",
+      "badgeType": "sale",
+      "tags": [
+        "sale",
+        "investment"
+      ],
+      "imageBg": "linear-gradient(135deg,#041E42,#0a2d5e)",
+      "terms": "Cash · Conventional",
+      "id": "1127-meridian-8",
+      "neighborhood": "South Beach",
+      "city": "Miami Beach, FL 33139",
+      "address": "1127 Meridian Ave #8",
+      "type": "Condo — 1 Bed / 1 Bath",
+      "mlsId": "A12065295",
+      "price": 209000,
+      "priceDisplay": "$209,000",
+      "priceNote": "$348/SF",
+      "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779512034/1115_meridian_c5mliq.jpg",
+      "coords": [
+        -80.135944,
+        25.78235
+      ],
+      "mapLabel": "$209K · 1127 Meridian",
+      "description": "Second-floor corner residence in Park Square, a boutique two-story Art Deco building on tree-lined Meridian Avenue in South Beach. 600 SF, 1 bed / 1 bath, garden views, directly across from Flamingo Park. The low-rise building keeps the feel private and helps limit the large special assessments common in high-rises.",
+      "highlights": [
+        "1 Bed · 1 Bath",
+        "600 SF",
+        "Corner unit",
+        "Art Deco low-rise",
+        "Across from Flamingo Park"
+      ],
+      "specs": {
+        "Beds": "1",
+        "Baths": "1",
+        "SF": "600",
+        "Year Built": "1956",
+        "Complex": "Park Square Condo",
+        "ML#": "A12065295"
+      }
+    },
+    {
+      "status": "active",
+      "badge": "For Sale",
+      "badgeType": "sale",
+      "tags": [
+        "sale",
+        "investment"
+      ],
+      "imageBg": "linear-gradient(135deg,#041E42,#0a2d5e)",
+      "terms": "Cash · Conventional",
+      "id": "5300-nw-87-606",
+      "neighborhood": "Doral",
+      "city": "Doral, FL 33178",
+      "address": "5300 NW 87th Ave #606",
+      "type": "Condo-Hotel — Furnished Studio",
+      "mlsId": "A12119479",
+      "price": 115000,
+      "priceDisplay": "$115,000",
+      "priceNote": "$163/SF",
+      "imageUrl": "",
+      "coords": [
+        -80.338157,
+        25.820707
+      ],
+      "mapLabel": "$115K · The Blue Resort",
+      "description": "Fully furnished 705 SF studio at The Blue Resort in central Doral, enrolled in the resort's established hotel rental program — hands-off income with personal use available. Kitchenette and spa-style bath with double vanity and soaking tub.",
+      "highlights": [
+        "Furnished studio",
+        "705 SF",
+        "Hotel rental program",
+        "Personal use allowed",
+        "Central Doral"
+      ],
+      "specs": {
+        "Beds": "Studio",
+        "Baths": "1",
+        "SF": "705",
+        "Year Built": "2007",
+        "Complex": "The Blue Resort",
+        "ML#": "A12119479"
+      }
+    },
+    {
+      "id": "6326-nw-4th-2",
+      "status": "active",
+      "badge": "For Rent",
+      "badgeType": "rent",
+      "tags": [
+        "rent"
+      ],
+      "neighborhood": "Little River",
+      "city": "Miami, FL 33150",
+      "address": "6326 NW 4th Ave #2",
+      "type": "Residential Rental — Apartment",
+      "mlsId": "A12100907",
+      "price": 1100,
+      "priceDisplay": "$1,100/mo",
+      "priceNote": "1 Bed / 1 Bath",
+      "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779511937/6326_nw_4_wjsqa5.jpg",
+      "imageBg": "linear-gradient(135deg,#0a1f0a,#153015)",
+      "coords": [
+        -80.2134,
+        25.839
+      ],
+      "mapLabel": "$1,100/mo · 6326 NW 4th",
+      "description": "1 bed / 1 bath apartment in Little River, minutes from Wynwood, Little Haiti and the Design District.",
+      "highlights": [
+        "1 Bed · 1 Bath",
+        "Little River",
+        "Annual lease"
+      ],
+      "specs": {
+        "Beds": "1",
+        "Baths": "1",
+        "Year Built": "1929",
+        "ML#": "A12100907"
+      },
+      "terms": "Annual lease"
     }
   ],
   "pending": [
@@ -1023,6 +1099,144 @@
     ],
     "rentals": [
       {
+        "address": "3071 SW 27th Ave #19",
+        "type": "Rental Placed",
+        "price": "$1,750/mo",
+        "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779521808/3071_SW_27th_Ave_19_lecdtl.jpg",
+        "coords": [
+          -80.2432,
+          25.7423
+        ],
+        "mapLabel": "$1,750/mo · 3071 SW 27th Ave",
+        "mapType": "rented",
+        "description": "Rental placed at Coco Palm Condo, Coconut Grove — $1,750/month.",
+        "highlights": [
+          "Coco Palm Condo",
+          "$1,750/month",
+          "Coconut Grove"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,750",
+          "Building": "Coco Palm Condo"
+        }
+      },
+      {
+        "address": "690 NE 85th St #1D",
+        "type": "Rental Placed",
+        "price": "$1,195/mo",
+        "imageUrl": "",
+        "coords": [
+          -80.18325,
+          25.85353
+        ],
+        "mapLabel": "$1,195/mo · 690 NE 85th St",
+        "mapType": "rented",
+        "description": "Rental placed at Biscayne Heights, Upper Eastside — $1,195/month.",
+        "highlights": [
+          "Biscayne Heights",
+          "$1,195/month",
+          "Upper Eastside"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,195",
+          "Building": "Biscayne Heights"
+        }
+      },
+      {
+        "address": "6326 NW 4th Ave #4",
+        "type": "Rental Placed",
+        "price": "$1,200/mo",
+        "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779518630/6326_nw_4_no4_pb34qq.jpg",
+        "coords": [
+          -80.2134,
+          25.839
+        ],
+        "mapLabel": "$1,200/mo · 6326 NW 4th Ave",
+        "mapType": "rented",
+        "description": "Rental placed at Gordon Dale Park, Little River — $1,200/month.",
+        "highlights": [
+          "Gordon Dale Park",
+          "$1,200/month",
+          "Little River"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,200",
+          "Building": "Gordon Dale Park"
+        }
+      },
+      {
+        "address": "7626 NE 6th Ct #5",
+        "type": "Rental Placed",
+        "price": "$1,950/mo",
+        "imageUrl": "",
+        "coords": [
+          -80.183805,
+          25.845325
+        ],
+        "mapLabel": "$1,950/mo · 7626 NE 6th Ct",
+        "mapType": "rented",
+        "description": "Rental placed at Aqua Marine, Upper Eastside — $1,950/month.",
+        "highlights": [
+          "Aqua Marine",
+          "$1,950/month",
+          "Upper Eastside"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,950",
+          "Building": "Aqua Marine"
+        }
+      },
+      {
+        "address": "7626 NE 6th Ct #1",
+        "type": "Rental Placed",
+        "price": "$1,595/mo",
+        "imageUrl": "",
+        "coords": [
+          -80.183805,
+          25.845325
+        ],
+        "mapLabel": "$1,595/mo · 7626 NE 6th Ct",
+        "mapType": "rented",
+        "description": "Rental placed at Aqua Marine, Upper Eastside — $1,595/month.",
+        "highlights": [
+          "Aqua Marine",
+          "$1,595/month",
+          "Upper Eastside"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,595",
+          "Building": "Aqua Marine"
+        }
+      },
+      {
+        "address": "3301 NE 5th Ave #1211",
+        "type": "Rental Placed",
+        "price": "$3,100/mo",
+        "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779512096/baypark_qxatx0.jpg",
+        "coords": [
+          -80.1878,
+          25.8098
+        ],
+        "mapLabel": "$3,100/mo · 3301 NE 5th Ave",
+        "mapType": "rented",
+        "description": "Rental placed at Bay Park Towers Condo, Edgewater — $3,100/month.",
+        "highlights": [
+          "Bay Park Towers Condo",
+          "$3,100/month",
+          "Edgewater"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$3,100",
+          "Building": "Bay Park Towers Condo"
+        }
+      },
+      {
         "address": "3301 NE 5th Ave #618",
         "type": "Rental Placed",
         "price": "$2,750/mo",
@@ -1043,6 +1257,29 @@
           "Type": "Rental",
           "Monthly": "$2,750",
           "Building": "Bay Park Towers Condo"
+        }
+      },
+      {
+        "address": "7615 Biscayne Blvd #2",
+        "type": "Rental Placed",
+        "price": "$1,300/mo",
+        "imageUrl": "",
+        "coords": [
+          -80.184264,
+          25.845284
+        ],
+        "mapLabel": "$1,300/mo · 7615 Biscayne Blvd",
+        "mapType": "rented",
+        "description": "Rental placed at Aqua Marine, Upper Eastside — $1,300/month.",
+        "highlights": [
+          "Aqua Marine",
+          "$1,300/month",
+          "Upper Eastside"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$1,300",
+          "Building": "Aqua Marine"
         }
       },
       {
