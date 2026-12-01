@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "agentName": "Michael McCourt",
@@ -12,8 +11,8 @@
     "instagram": "https://www.instagram.com/michaelmccourt10/",
     "mapboxToken": "pk.eyJ1IjoibWlrZW1jYzEwIiwiYSI6ImNtcGhxMnN0ZDAxZHcyd29yOWJrbHBsMXgifQ.XY6EeztU8KfuxxDq1X35JQ",
     "stats": {
-      "totalVolume": "$7.8M+",
-      "transactions": 26,
+      "totalVolume": "$9.9M+",
+      "transactions": 32,
       "activeListings": 4,
       "gliBrokerageVolume": "$1B+"
     },
@@ -553,6 +552,37 @@
   ],
   "closed": {
     "sales": [
+      {
+        "address": "695-701 NE 67th St",
+        "type": "Multifamily",
+        "price": "$1,200,000",
+        "coords": [
+          -80.182127,
+          25.837554
+        ],
+        "mapLabel": "$1,200,000 · 701 NE 67th",
+        "mapType": "sold",
+        "imageUrl": "https://michaelmccourtre.com/images/695-701-ne-67-st.jpg",
+        "description": "Two-parcel sale in Belle Meade, east of Biscayne: a 2-unit duplex plus the adjacent lot, 14,375 SF of combined land zoned T3-L. Represented the seller from contract through closing in November 2026.",
+        "highlights": [
+          "Duplex + adjacent lot",
+          "14,375 SF land",
+          "T3-L zoning",
+          "Seller representation"
+        ],
+        "specs": {
+          "Type": "Multifamily (Duplex)",
+          "Neighborhood": "Belle Meade",
+          "Sale Price": "$1,200,000",
+          "Land": "14,375 SF",
+          "Building": "2,913 SF",
+          "Zoning": "T3-L",
+          "Closed": "November 2026",
+          "Status": "Sold"
+        },
+        "neighborhood": "Belle Meade",
+        "city": "Miami, FL 33138"
+      },
       {
         "address": "10541 SW 184th St",
         "type": "Multifamily",
