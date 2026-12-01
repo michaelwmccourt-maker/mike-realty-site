@@ -12,8 +12,8 @@
     "mapboxToken": "pk.eyJ1IjoibWlrZW1jYzEwIiwiYSI6ImNtcGhxMnN0ZDAxZHcyd29yOWJrbHBsMXgifQ.XY6EeztU8KfuxxDq1X35JQ",
     "stats": {
       "totalVolume": "$9.9M+",
-      "transactions": 32,
-      "activeListings": 4,
+      "transactions": 33,
+      "activeListings": 10,
       "gliBrokerageVolume": "$1B+"
     },
     "videos": [
@@ -348,16 +348,16 @@
       "address": "7400 SW 98th St",
       "type": "Residential Land",
       "mlsId": "A12075369",
-      "price": 1900000,
-      "priceDisplay": "$1,900,000",
-      "priceNote": "$103/SF",
+      "price": 1600000,
+      "priceDisplay": "$1,600,000",
+      "priceNote": "$86/SF",
       "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1787518493/Screenshot_2026-08-23_at_4.53.52_PM_zmifll.png",
       "imageBg": "linear-gradient(135deg,#041E42,#0a2d5e)",
       "coords": [
         -80.3125,
         25.6638
       ],
-      "mapLabel": "$1.9M · 7400 SW 98th St",
+      "mapLabel": "$1.6M · 7400 SW 98th St",
       "description": "Undeveloped residential land in the heart of Pinecrest — 18,500 SF (0.42 acres) zoned residential. One of Miami-Dade's most coveted addresses, Pinecrest offers top-rated schools, estate-sized lots, and a quiet suburban character minutes from Coral Gables and Coconut Grove. Build your custom dream home or hold as a premium land asset.",
       "highlights": [
         "18,500 SF · 0.42 acres",
@@ -465,51 +465,6 @@
         "ML#": "A12070506"
       },
       "terms": "All Cash · Conventional · FHA · VA"
-    },
-    {
-      "id": "bay-park-618",
-      "status": "active",
-      "badge": "For Rent",
-      "badgeType": "rent",
-      "tags": [
-        "rent"
-      ],
-      "neighborhood": "Edgewater",
-      "city": "Miami, FL 33137",
-      "address": "3301 NE 5th Ave #618",
-      "type": "Residential Rental — Bay Park Towers Condo",
-      "mlsId": "A11995674",
-      "price": 2950,
-      "priceDisplay": "$2,950/mo",
-      "priceNote": "Annual Unfurnished",
-      "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779512096/baypark_qxatx0.jpg",
-      "imageBg": "linear-gradient(135deg,#0a1a2e,#0f3060)",
-      "coords": [
-        -80.1878,
-        25.8098
-      ],
-      "mapLabel": "$2,950/mo · Bay Park",
-      "description": "Spacious 2BD/2BA at Bay Park Towers in Edgewater. Guard-gated community with resort-style bayfront pool, tennis courts, and fitness center. Exceptionally large closets. Steps from Margaret Pace Park, Design District, and Wynwood.",
-      "highlights": [
-        "2BD / 2BA · 1,230 SF",
-        "Floor 6 of 13",
-        "Guard-gated community",
-        "Bayfront pool overlooking Biscayne Bay",
-        "Tennis courts · Fitness center",
-        "1 assigned parking space",
-        "Steps from Margaret Pace Park",
-        "Near Design District & Wynwood",
-        "App fee: $150 · Renewable lease"
-      ],
-      "specs": {
-        "Bedrooms": "2",
-        "Bathrooms": "2",
-        "Sq Ft": "1,230",
-        "Year Built": "1961",
-        "Floor": "6 of 13",
-        "Available": "Now"
-      },
-      "terms": "Annual unfurnished · Available now"
     }
   ],
   "pending": [
@@ -959,7 +914,7 @@
       {
         "address": "13151 SW 62 Ter Unit 103",
         "type": "Condominium",
-        "price": "$220,000",
+        "price": "$230,000",
         "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779521609/13151_SW_62_TER_UNIT_103_u1zq3a.jpg",
         "coords": [
           -80.3412,
@@ -1067,6 +1022,29 @@
       }
     ],
     "rentals": [
+      {
+        "address": "3301 NE 5th Ave #618",
+        "type": "Rental Placed",
+        "price": "$2,750/mo",
+        "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1779512096/baypark_qxatx0.jpg",
+        "coords": [
+          -80.1878,
+          25.8098
+        ],
+        "mapLabel": "$2,750/mo · 3301 NE 5th Ave",
+        "mapType": "rented",
+        "description": "Rental placed at Bay Park Towers Condo, Edgewater — $2,750/month.",
+        "highlights": [
+          "Bay Park Towers",
+          "$2,750/month",
+          "Edgewater"
+        ],
+        "specs": {
+          "Type": "Rental",
+          "Monthly": "$2,750",
+          "Building": "Bay Park Towers Condo"
+        }
+      },
       {
         "address": "1081 NE 41st Ter",
         "type": "Rental Placed",
