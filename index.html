@@ -923,14 +923,14 @@ function renderCarousel(d) {
       ${i.description?`<p class="closed-card-desc">${i.description.substring(0,80)}...</p>`:''}
       <p class="closed-card-price">${i.price}</p></div></div>`);
   });
-  (d.closed.leases||[]).forEach(i => {
+  (d.closed.leases||[]).slice().sort((a,b)=>(parseFloat((b.price||'0').replace(/[$,]/g,''))||0)-(parseFloat((a.price||'0').replace(/[$,]/g,''))||0)).forEach(i => {
     cards.push(`<div class="closed-card" onclick='openClosedModal(${JSON.stringify(i)})'>
       <div class="closed-card-img">${i.imageUrl?`<img src="${i.imageUrl}" alt="${i.address}" loading="lazy">`:'<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;opacity:0.2;font-family:var(--serif-display);font-size:28px;color:var(--gold);">Lease</div>'}<span class="closed-card-badge badge-leased">Leased</span></div>
       <div class="closed-card-body"><p class="closed-card-type">${i.type}</p><p class="closed-card-addr">${i.address}</p>
       ${i.description?`<p class="closed-card-desc">${i.description.substring(0,80)}...</p>`:''}
       <p class="closed-card-price">${i.price}</p></div></div>`);
   });
-  (d.closed.rentals||[]).forEach(i => {
+  (d.closed.rentals||[]).slice().sort((a,b)=>(parseFloat((b.price||'0').replace(/[$,]/g,''))||0)-(parseFloat((a.price||'0').replace(/[$,]/g,''))||0)).forEach(i => {
     cards.push(`<div class="closed-card" onclick='openClosedModal(${JSON.stringify(i)})'>
       <div class="closed-card-img">${i.imageUrl?`<img src="${i.imageUrl}" alt="${i.address}" loading="lazy">`:'<div style="display:flex;align-items:center;justify-content:center;width:100%;height:100%;opacity:0.2;font-family:var(--serif-display);font-size:28px;color:var(--gold);">Rental</div>'}<span class="closed-card-badge badge-rented">Rented</span></div>
       <div class="closed-card-body"><p class="closed-card-type">${i.type}</p><p class="closed-card-addr">${i.address}</p>
