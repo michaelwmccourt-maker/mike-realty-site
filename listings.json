@@ -13,7 +13,7 @@
     "stats": {
       "totalVolume": "$9.9M+",
       "transactions": 39,
-      "activeListings": 12,
+      "activeListings": 13,
       "gliBrokerageVolume": "$1B+"
     },
     "videos": [
@@ -243,6 +243,50 @@
         "Zoning": "T6-36a(L)"
       },
       "terms": "All Cash · Conventional/Refinance"
+    },
+    {
+      "id": "2342-2350-nw-36th",
+      "status": "active",
+      "badge": "For Sale",
+      "badgeType": "sale",
+      "tags": [
+        "sale",
+        "investment"
+      ],
+      "neighborhood": "Allapattah",
+      "city": "Miami, FL 33142",
+      "address": "2342-2350 NW 36th St",
+      "type": "Land — Commercial · Zoning T6-8-O",
+      "mlsId": "A12134073",
+      "price": 2990000,
+      "priceDisplay": "$2,990,000",
+      "priceNote": "$138/SF",
+      "imageUrl": "https://res.cloudinary.com/dq1n9kjox/image/upload/v1796771818/2342-2350-NW-36-St-aerial_stsypf.jpg",
+      "imageBg": "linear-gradient(135deg,#041E42,#0a2d5e)",
+      "coords": [
+        -80.23511,
+        25.80915
+      ],
+      "mapLabel": "$2.99M · 2342-2350 NW 36th St",
+      "description": "Half-acre T6-8-O site in Allapattah — 21,600 SF across two folios sold together, with 160 ft of frontage on NW 36th St and 135 ft of depth. Improved with a transmission shop (9 car lifts) and a leased billboard lot providing income. Ideal for an owner-user — auto, collision, dealership, contractor yard or service business — or as a development site: Miami 21 T6-8-O allows up to 8 stories, roughly 108,000 SF buildable (FLR 5) and about 74 units by right, suited to multifamily, workforce or Live Local Act housing, mixed-use or self-storage. Minutes to I-95, SR-112, the Health District, Wynwood, the Design District and MIA. Showings by appointment only — please do not disturb the business. Buyer to verify zoning, density and development figures with the City of Miami.",
+      "highlights": [
+        "21,600 SF · 0.50 acres",
+        "160 ft frontage on NW 36th St",
+        "Zoning T6-8-O — up to 8 stories",
+        "~74 units / ~108,000 SF by right",
+        "Transmission shop + billboard income",
+        "Owner-user or development play"
+      ],
+      "specs": {
+        "Lot SF": "21,600",
+        "Lot Front": "160 ft",
+        "Lot Depth": "135 ft",
+        "Acres": "0.50",
+        "Zoning": "T6-8-O",
+        "Folios": "2",
+        "ML#": "A12134073"
+      },
+      "terms": "All Cash · Conventional"
     },
     {
       "id": "314-ne-26th",
